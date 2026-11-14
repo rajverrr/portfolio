@@ -50,7 +50,7 @@ export const DESK_CARDS = [
         'Relational Data Integrity: PostgreSQL database schemas with Supabase Auth, Row-Level Security (RLS), and RESTful Node/Express APIs'
       ],
       learnMore: {
-        href: 'https://github.com/shashwat-28410/couple-watch',
+        href: 'https://github.com/rajverrr/couple-watch',
         label: 'Inspect CoupleWatch Code'
       }
     }
@@ -78,7 +78,7 @@ export const DESK_CARDS = [
         'Tools & Workflow: Git, GitHub, VS Code, Vercel, npm, Postman'
       ],
       learnMore: {
-        href: 'https://github.com/shashwat-28410',
+        href: 'https://github.com/rajverrr',
         label: 'View GitHub Profile'
       }
     }
@@ -105,7 +105,7 @@ export const DESK_CARDS = [
         'Codebase & UI Performance: 60 FPS animation loop stability and 100/100 Lighthouse performance audits'
       ],
       learnMore: {
-        href: 'https://github.com/shashwat-28410',
+        href: 'https://github.com/rajverrr',
         label: 'View Repository Statistics & Code'
       }
     }
@@ -125,14 +125,14 @@ export const DESK_CARDS = [
       shout: 'EXPLORE THE SOURCE ON GITHUB',
       bulletsIntro: 'Featured public repositories:',
       bullets: [
-        'couple-watch — GitHub: shashwat-28410/couple-watch (React, Vite, Supabase, WebRTC)',
-        'mission_ai_copilot — GitHub: shashwat-28410/mission_ai_copilot (SIH Finalist Lunar Dashboard)',
+        'couple-watch — GitHub: rajverrr/couple-watch (React, Vite, Supabase, WebRTC)',
+        'mission_ai_copilot — GitHub: rajverrr/mission_ai_copilot (SIH Finalist Lunar Dashboard)',
         'Full-Stack Experiments — Modular code samples, REST API backends, and responsive UI components',
         'Open for Collaboration — Welcoming issues, PRs, and collaborative project discussions'
       ],
       learnMore: {
-        href: 'https://github.com/shashwat-28410',
-        label: 'Open GitHub: @shashwat-28410'
+        href: 'https://github.com/rajverrr',
+        label: 'Open GitHub: @rajverrr'
       }
     }
   },
@@ -209,7 +209,7 @@ export const DESK_CARDS = [
       bulletsIntro: 'Connect across channels:',
       bullets: [
         'Email: rajsingraj234@gmail.com — Best for internships & inquiries',
-        'GitHub: github.com/shashwat-28410 — Public repositories & project source code',
+        'GitHub: github.com/rajverrr — Public repositories & project source code',
         'LinkedIn: linkedin.com/in/rj-b96407374 — Professional profile & networking',
         'Location: Bengaluru, Karnataka, India',
         'Live Projects: couplewatch.in & mission-ai-copilot.onrender.com'

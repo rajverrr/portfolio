@@ -296,7 +296,7 @@ export function FullscreenModal({ activeItem, onClose }) {
                     <StreamlineIcon name="external-link" size={12} strokeWidth={2} />
                   </a>
                   <a
-                    href="https://github.com/shashwat-28410/couple-watch"
+                    href="https://github.com/rajverrr/couple-watch"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="cdesk__btn"
@@ -350,7 +350,7 @@ export function FullscreenModal({ activeItem, onClose }) {
                     <StreamlineIcon name="external-link" size={12} strokeWidth={2} />
                   </a>
                   <a
-                    href="https://github.com/shashwat-28410/mission_ai_copilot"
+                    href="https://github.com/rajverrr/mission_ai_copilot"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="cdesk__btn"
@@ -383,14 +383,14 @@ export function FullscreenModal({ activeItem, onClose }) {
                 Direct Profiles:
               </span>
               <a
-                href="https://github.com/shashwat-28410"
+                href="https://github.com/rajverrr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cdesk__btn"
                 style={{ fontSize: '12px', padding: '6px 14px', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
               >
                 <StreamlineIcon name="github" size={14} strokeWidth={2} />
-                <span>GitHub: @shashwat-28410</span>
+                <span>GitHub: @rajverrr</span>
               </a>
               <a
                 href="https://www.linkedin.com/in/rj-b96407374/"

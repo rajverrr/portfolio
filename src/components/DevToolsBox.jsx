@@ -122,7 +122,7 @@ export function DevToolsBox({ ambient = true, onClick }) {
             fontSize="8"
             letterSpacing="0.14em"
           >
-            @shashwat-28410
+            @rajverrr
           </text>
 
           {/* Pinned Tag Badges on lower crate */}

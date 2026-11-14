@@ -329,7 +329,7 @@ export function CommunityDesk() {
                     blank={false}
                     name="Rajveer Singh"
                     jobTitle="Full-Stack Developer | AI/ML"
-                    handle="@shashwat-28410"
+                    handle="@rajverrr"
                     email="rajsingraj234@gmail.com"
                     orgName="Newton School of Technology"
                     ambient={true}

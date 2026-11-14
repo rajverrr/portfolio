@@ -83,7 +83,7 @@ export function MemberBadge({
   paid = true,
   pronouns = 'he/him',
   jobTitle = 'Full-Stack Developer | AI/ML',
-  handle = '@shashwat-28410',
+  handle = '@rajverrr',
   signature = null,
   email = 'rajsingraj234@gmail.com',
   orgName = 'Newton School of Technology',
