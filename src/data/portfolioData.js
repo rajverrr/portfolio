@@ -210,7 +210,7 @@ export const DESK_CARDS = [
       bullets: [
         'Email: rajsingraj234@gmail.com — Best for internships & inquiries',
         'GitHub: github.com/rajverrr — Public repositories & project source code',
-        'LinkedIn: linkedin.com/in/rj-b96407374 — Professional profile & networking',
+        'LinkedIn: linkedin.com/in/rajverrr — Professional profile & networking',
         'Location: Bengaluru, Karnataka, India',
         'Live Projects: couplewatch.in & mission-ai-copilot.onrender.com'
       ],

@@ -393,7 +393,7 @@ export function FullscreenModal({ activeItem, onClose }) {
                 <span>GitHub: @rajverrr</span>
               </a>
               <a
-                href="https://www.linkedin.com/in/rj-b96407374/"
+                href="https://www.linkedin.com/in/rajverrr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cdesk__btn"
